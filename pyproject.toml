@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cliny"
+version = "1.0.0"
+description = "A tiny CLI library for Python scripts"
+authors = [{ name = "x-io Technologies Limited", email = "info@x-io.co.uk" }]
+license = {file = "LICENSE.md"}
+
+[project.urls]
+Repository = "https://github.com/xioTechnologies/CLIny"
+
+[tool.setuptools]
+py-modules = ["cliny"]
